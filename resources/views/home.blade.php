@@ -24,8 +24,8 @@
             <div class="col-md-4 mb-3">
                 <div class="card shadow">
                     <div class="card-body">
-                        <h3>Sejarah</h3>
-                        <p>Sejarah berdirinya sekolah dari awal hingga kini.</p>
+                        <h3>Profile</h3>
+                        <p>Profile sekolah</p>
                         <a href="/sejarah" class="btn btn-primary">Buka</a>
                     </div>
                 </div>

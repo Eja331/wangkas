@@ -38,23 +38,29 @@
                 <div class="card shadow history-card">
 
                     <h2 class="history-title mb-4 text-center">
-                        Sejarah SMA Negeri 9 Kota Bogor
+                        Profile SMAS Cahaya Sakti
                     </h2>
 
                     <p class="history-text">
-                        Bangunan SMAN 9 Bogor memiliki sejarah panjang yang dimulai sejak era kolonial Belanda,
-                        di mana gedung tersebut awalnya dikenal sebagai <strong>Kartini School</strong> atau
-                        <strong>Sekolah Kartini</strong>, yang didirikan secara resmi pada tanggal <strong>2 Mei 1915</strong>.
-                        Pada zamannya, sekolah ini merupakan institusi pendidikan eksklusif yang ditujukan khusus
-                        bagi anak perempuan pribumi dari kalangan berada.
+                        <strong>SMA CAHAYA SAKTI merupakan sekolah Nasional dan Pluralis berstandar 
+                        Nasional dan berpotensi sekolah bertaraf internasional.</strong> 
+                        SMA Cahaya Sakti berdiri pada tahun 1981 di bawah naungan Yayasan Cahaya Sakti. 
+                        Dan SMA Cahaya Sakti telah terakreditasi dengan predikat <strong> "A" (baik sekali)</strong>, 
+                        karena SMA Cahaya Sakti didukung oleh tenaga-tenaga pendidik yang 
+                        profesional serta menerapkan Kurikulum Tingkat Satuan Pendidikan (KTSP) yang dirancang 
+                        sedemikian rupa antara kurikulum keilmuan (IPTEK), dengan penambahan bahasa Inggris 
+                        dan Mandarin yang selalu menghadirkan guru bantu (Native Speaker dari China).
                     </p>
 
-                    <p class="history-text mt-3">
-                        Setelah melalui perjalanan sejarah panjang dan perubahan fungsi bangunan pasca kemerdekaan,
-                        <strong>SMAN 9 Bogor resmi didirikan pada Mei 2001</strong> sebagai filial dari SMAN 6 Bogor.
-                        Kini sekolah ini telah menjadi institusi mandiri yang berfokus pada pendidikan karakter,
-                        prestasi akademik dan non-akademik, serta kesiapan menghadapi tantangan global.
-                    </p>
+                    <!-- <p class="history-text mt-3">
+                        Dengan kegigihan <strong>Ibu Dra. RR. Siti Sofinah dan Kawan-kawan</strong> kemudian mengalami perkembangan berdasarkan <strong>SK Menteri Pendidikan
+                        dan Kebudayaan Republik Indonesia No. 022/0/1981 tentang Penunggalan Sekolah</strong> dari <strong>SMEA 12 Filial</strong> terhitung mulai tanggal 1 Juli 1981
+                        menjadi sekolah Negeri dengan nama <strong>SMEA Negeri 25 Jakarta</strong>.
+
+                        Berdasarkan Keputusan <strong>Menteri Pendidikan Dan Kebudayaan Republik Indonesia No. 036/0/1997 tentang Perubahan Nomenklatur SMKTA Menjadi SMK Serta Organisasi Dan Tata Kerja SMK,
+                        SMEA Negeri 25 Jakarta, Jalan Cipulir 1 Kecamatan Kebayoran Lama Kotamadya Jakarta Selatan Keputusan Kelembagaan 0220/0/1981 14-07-81 Sekolah</strong> Hasil Perubahan Menjadi 
+                        <strong>SMK Negeri 43 Jakarta Kantor 212472 Kecamatan Kebayoran Lama Kota Administrasi Jakarta Selatan</strong>.
+                    </p> -->
 
                 </div>
             </div>
@@ -66,12 +72,10 @@
             {{-- Card Visi --}}
             <div class="col-lg-5">
                 <div class="card shadow visi-misi-card h-100">
-                    <h2 class="visi-misi-title mb-3 text-center">Visi SMAN 9 Bogor</h2>
+                    <h2 class="visi-misi-title mb-3 text-center">Visi SMAS Cahaya Sakti</h2>
 
                     <p class="visi-misi-text">
-                        Visi sekolah ini diwujudkan melalui berbagai misi yang mengarah pada pembentukan generasi yang:
-                        <strong>bertakwa, cerdas, berkarakter, menguasai IPTEK, berwawasan lingkungan,</strong>
-                        dan memiliki <strong>daya saing global</strong>.
+                        Terciptanya sekolah berprestasi berdasarkan iman dan taqwa, ilmu pengetahuan, dan teknologi, sosial budaya.
                     </p>
                 </div>
             </div>
@@ -79,14 +83,16 @@
             {{-- Card Misi --}}
             <div class="col-lg-5">
                 <div class="card shadow visi-misi-card h-100">
-                    <h2 class="visi-misi-title mb-3 text-center">Misi SMAN 9 Bogor</h2>
+                    <h2 class="visi-misi-title mb-3 text-center">Misi SMAS Cahaya Sakti</h2>
 
                     <ul class="misi-list">
-                        <li>Meningkatkan keimanan dan ketakwaan siswa.</li>
-                        <li>Menanamkan dan memperkuat karakter unggul.</li>
-                        <li>Meningkatkan prestasi akademik serta non-akademik.</li>
-                        <li>Mengoptimalkan pemanfaatan IPTEK dalam pembelajaran.</li>
-                        <li>Mengembangkan budaya sekolah yang sehat dan berwawasan lingkungan.</li>
+                        <li>Melaksanakan kegiatan belajar mengajar secara efektif..</li>
+                        <li>Menerapkan metode dan media pengajaran secara multi dimensional.</li>
+                        <li>Mengembangkan potensi peserta didik secara optimal untuk menjadi wirausahawan yang kreatif dan inovatif.</li>
+                        <li>Menumbuhkan dan meningkatkan potensi siswa melalui kegiatan intrakulikuler dan  ekstrakulikuler.</li>
+                        <li>Melatih dan menerapakan tentang IPTEK.</li>
+                        <li>Menumbuhkan penghayatan dan penerapan kehidupan beragama.</li>
+                        <li>Melestarikan dan mengembangkan budaya bangsa melalui berbagai kegiatan.</li>
                     </ul>
                 </div>
             </div>
